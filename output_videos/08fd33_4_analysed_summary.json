@@ -1,0 +1,178 @@
+{
+  "duration_s": 30.0,
+  "frames": 750,
+  "fps": 25.0,
+  "teams": {
+    "1": {
+      "possession_pct": 49.7,
+      "passes": 5,
+      "turnovers_won": 2,
+      "total_distance_m": 452.9,
+      "top_speed_kmh": 24.4,
+      "tracks": 18
+    },
+    "2": {
+      "possession_pct": 50.3,
+      "passes": 7,
+      "turnovers_won": 3,
+      "total_distance_m": 465.3,
+      "top_speed_kmh": 23.9,
+      "tracks": 18
+    }
+  },
+  "events": [
+    {
+      "type": "pass",
+      "frame": 85,
+      "from_player": 18,
+      "to_player": 33,
+      "from_team": 1,
+      "to_team": 1,
+      "released_frame": 53
+    },
+    {
+      "type": "pass",
+      "frame": 102,
+      "from_player": 33,
+      "to_player": 17,
+      "from_team": 1,
+      "to_team": 1,
+      "released_frame": 95
+    },
+    {
+      "type": "pass",
+      "frame": 157,
+      "from_player": 17,
+      "to_player": 35,
+      "from_team": 1,
+      "to_team": 1,
+      "released_frame": 128
+    },
+    {
+      "type": "pass",
+      "frame": 292,
+      "from_player": 35,
+      "to_player": 37,
+      "from_team": 1,
+      "to_team": 1,
+      "released_frame": 288
+    },
+    {
+      "type": "turnover",
+      "frame": 329,
+      "from_player": 37,
+      "to_player": 2,
+      "from_team": 1,
+      "to_team": 2,
+      "released_frame": 305
+    },
+    {
+      "type": "pass",
+      "frame": 392,
+      "from_player": 2,
+      "to_player": 7,
+      "from_team": 2,
+      "to_team": 2,
+      "released_frame": 335
+    },
+    {
+      "type": "pass",
+      "frame": 444,
+      "from_player": 7,
+      "to_player": 13,
+      "from_team": 2,
+      "to_team": 2,
+      "released_frame": 423
+    },
+    {
+      "type": "pass",
+      "frame": 501,
+      "from_player": 13,
+      "to_player": 39,
+      "from_team": 2,
+      "to_team": 2,
+      "released_frame": 451
+    },
+    {
+      "type": "pass",
+      "frame": 540,
+      "from_player": 39,
+      "to_player": 40,
+      "from_team": 2,
+      "to_team": 2,
+      "released_frame": 520
+    },
+    {
+      "type": "pass",
+      "frame": 560,
+      "from_player": 40,
+      "to_player": 13,
+      "from_team": 2,
+      "to_team": 2,
+      "released_frame": 550
+    },
+    {
+      "type": "pass",
+      "frame": 605,
+      "from_player": 13,
+      "to_player": 7,
+      "from_team": 2,
+      "to_team": 2,
+      "released_frame": 589
+    },
+    {
+      "type": "pass",
+      "frame": 650,
+      "from_player": 7,
+      "to_player": 5,
+      "from_team": 2,
+      "to_team": 2,
+      "released_frame": 616
+    },
+    {
+      "type": "turnover",
+      "frame": 660,
+      "from_player": 5,
+      "to_player": 3,
+      "from_team": 2,
+      "to_team": 1,
+      "released_frame": 656
+    },
+    {
+      "type": "pass",
+      "frame": 677,
+      "from_player": 3,
+      "to_player": 6,
+      "from_team": 1,
+      "to_team": 1,
+      "released_frame": 666
+    },
+    {
+      "type": "turnover",
+      "frame": 690,
+      "from_player": 6,
+      "to_player": 1,
+      "from_team": 1,
+      "to_team": 2,
+      "released_frame": 682
+    },
+    {
+      "type": "turnover",
+      "frame": 698,
+      "from_player": 1,
+      "to_player": 11,
+      "from_team": 2,
+      "to_team": 1,
+      "released_frame": 697
+    },
+    {
+      "type": "turnover",
+      "frame": 720,
+      "from_player": 11,
+      "to_player": 1,
+      "from_team": 1,
+      "to_team": 2,
+      "released_frame": 719
+    }
+  ]
+}

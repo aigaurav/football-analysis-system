@@ -1,0 +1,106 @@
+{
+  "duration_s": 20.0,
+  "frames": 500,
+  "fps": 25.0,
+  "teams": {
+    "1": {
+      "possession_pct": 43.6,
+      "passes": 1,
+      "turnovers_won": 4,
+      "total_distance_m": 248.0,
+      "top_speed_kmh": 39.8,
+      "tracks": 80
+    },
+    "2": {
+      "possession_pct": 56.4,
+      "passes": 1,
+      "turnovers_won": 3,
+      "total_distance_m": 80.7,
+      "top_speed_kmh": 31.1,
+      "tracks": 73
+    }
+  },
+  "events": [
+    {
+      "type": "pass",
+      "frame": 109,
+      "from_player": 16,
+      "to_player": 26,
+      "from_team": 2,
+      "to_team": 2,
+      "released_frame": 43
+    },
+    {
+      "type": "turnover",
+      "frame": 133,
+      "from_player": 26,
+      "to_player": 20,
+      "from_team": 2,
+      "to_team": 1,
+      "released_frame": 114
+    },
+    {
+      "type": "turnover",
+      "frame": 213,
+      "from_player": 20,
+      "to_player": 75,
+      "from_team": 1,
+      "to_team": 2,
+      "released_frame": 138
+    },
+    {
+      "type": "turnover",
+      "frame": 281,
+      "from_player": 75,
+      "to_player": 74,
+      "from_team": 2,
+      "to_team": 1,
+      "released_frame": 219
+    },
+    {
+      "type": "pass",
+      "frame": 326,
+      "from_player": 74,
+      "to_player": 90,
+      "from_team": 1,
+      "to_team": 1,
+      "released_frame": 286
+    },
+    {
+      "type": "turnover",
+      "frame": 380,
+      "from_player": 90,
+      "to_player": 98,
+      "from_team": 1,
+      "to_team": 2,
+      "released_frame": 346
+    },
+    {
+      "type": "turnover",
+      "frame": 442,
+      "from_player": 98,
+      "to_player": 126,
+      "from_team": 2,
+      "to_team": 1,
+      "released_frame": 386
+    },
+    {
+      "type": "turnover",
+      "frame": 452,
+      "from_player": 126,
+      "to_player": 139,
+      "from_team": 1,
+      "to_team": 2,
+      "released_frame": 450
+    },
+    {
+      "type": "turnover",
+      "frame": 471,
+      "from_player": 139,
+      "to_player": 126,
+      "from_team": 2,
+      "to_team": 1,
+      "released_frame": 457
+    }
+  ]
+}

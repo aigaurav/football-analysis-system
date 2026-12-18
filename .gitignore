@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+datasets/
+runs/
+stubs/*.pkl
+input_videos/*.mp4
+output_videos/*.mp4
+*.pt
+!models/best.pt
+.DS_Store

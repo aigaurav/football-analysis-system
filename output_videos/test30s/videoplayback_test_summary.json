@@ -1,0 +1,24 @@
+{
+  "duration_s": 30.0,
+  "frames": 750,
+  "fps": 25.0,
+  "teams": {
+    "1": {
+      "possession_pct": 0.0,
+      "passes": 0,
+      "turnovers_won": 0,
+      "total_distance_m": 0.0,
+      "top_speed_kmh": 0.0,
+      "tracks": 23
+    },
+    "2": {
+      "possession_pct": 0.0,
+      "passes": 0,
+      "turnovers_won": 0,
+      "total_distance_m": 0.0,
+      "top_speed_kmh": 0.0,
+      "tracks": 16
+    }
+  },
+  "events": []
+}

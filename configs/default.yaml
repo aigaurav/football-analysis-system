@@ -1,0 +1,31 @@
+# Football Analysis System: default settings.
+# Every key is optional; anything omitted falls back to football_analysis/config.py.
+
+detection:
+  weights: models/best.pt
+  imgsz: 1280            # inference resolution; lower is faster, but the ball gets missed
+  batch: 4
+  ball_conf: 0.15
+
+tracking:
+  track_buffer_s: 1.8    # seconds a lost player keeps their id
+  min_track_frames: 8
+  fuse_score: false
+
+ball:
+  max_gap_frames: 25     # interpolate the ball across gaps up to 1 s
+  possession_distance_px: 70
+  min_possession_frames: 6
+
+pitch:
+  # Calibrated for input_videos/08fd33_4.mp4 (1920x1080).
+  # Order: bottom-left, top-left, top-right, bottom-right of a pitch strip
+  # 68 m wide (touchline to touchline) and 23.32 m long.
+  pixel_vertices: [[110, 1035], [265, 275], [910, 260], [1640, 915]]
+  width_m: 68.0
+  length_m: 23.32
+  reference_size: [1920, 1080]
+
+speed:
+  window_frames: 5
+  max_speed_kmh: 40.0
